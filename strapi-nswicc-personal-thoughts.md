@@ -4,6 +4,7 @@
 - That means our frontend UI layout is mostly fixed. We can customise a bit, but not much. We cannot drag and drop web elements and stuff.  
 - The admin UI is very user-friendly and very easy to manage content, and it includes roles and permissions for controlling data access and edits.  
 - We can configure Strapi to use PostgreSQL.
+- Strapi also allows for role-based access to content manager and allows for external authentication using JWT etc..
 
 ---
 
