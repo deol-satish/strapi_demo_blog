@@ -57,7 +57,46 @@ Once the backend is running:
   * Set **Roles & Permissions** for public and authenticated users
   * Enable or disable **API access** for each content type
 
+
+### ✅ Fixing Access Issues in Strapi
+
+If you're having trouble accessing your Strapi API (for example, `GET` requests to your `Post` collection aren't working), follow these steps to update your permissions:
+
+1. **Go to**:
+   `Settings` → `Users & Permissions Plugin` → `Roles`
+
+2. **Select the** `Public` **role**.
+
+3. **Scroll to the** `Post` **section**.
+
+4. **Enable** the following permissions:
+
+   * `find` (to allow fetching multiple posts)
+   * `findOne` (to allow fetching a single post)
+
+5. **Click the "Save" button** to apply your changes.
+
 ---
+
+### 🛠 Understanding Key Sections in Strapi
+
+* **Content Manager**
+  This is where you **add, edit, or delete entries** in your Collection Types (like `Post`) and Single Types. Think of it as your content dashboard.
+
+* **Content-Type Builder**
+  This section is used to **create and structure your data models**, including:
+
+  * **Collection Types** (e.g., a blog `Post`)
+  * **Single Types** (e.g., a `Homepage` or `About Us` page)
+  * **Components**, which are reusable blocks that can be added to both Collection and Single Types
+
+---
+
+### More info on complex Strapi scenarios involving linked components
+
+When Strapi content becomes complex or involves linking to other components, the default Strapi APIs do not automatically return the full content. To access data from specific components or linked components, you need to use the interactive query builder. This tool makes it easier to specify exactly which component data you want to retrieve. Without explicitly indicating the components or linked components you require, the API response will exclude their content.
+
+For more information, see the [Strapi Interactive Query Builder documentation](https://docs.strapi.io/cms/api/rest/interactive-query-builder).
 
 ### 🧠 What is Strapi?
 
@@ -72,6 +111,23 @@ Key features:
 * 💻 Built with JavaScript/TypeScript – developer friendly
 
 ---
+
+
+Strapi does allow external authentication and gives role-based permission to manage content and content-type builder separately.
+
+And other things **Strapi** allows us to do:
+
+1. **Custom APIs** – Easily create and extend REST or GraphQL APIs.
+2. **Content Localization** – Manage content in multiple languages.
+3. **Custom Plugins** – Build or install plugins to extend functionality.
+4. **Media Library** – Manage and upload media files with built-in storage options.
+5. **Webhook Support** – Automate workflows via webhooks.
+6. **Flexible Data Modeling** – Use the Content-Type Builder or define models programmatically.
+7. **Headless CMS** – Fully decoupled; use with any frontend (React, Vue, etc.).
+8. **Role-based Access Control (RBAC)** – Fine-grained access for both admins and public users.
+9. **Custom Policies & Middleware** – Add authentication, authorization, and logic at route level.
+10. **Database Agnostic** – Works with PostgreSQL, MySQL, SQLite, MongoDB (via community plugins).
+
 
 ### 🔗 Useful Links
 
